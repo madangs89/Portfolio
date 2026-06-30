@@ -120,7 +120,6 @@ export const projects = [
       "https://res.cloudinary.com/dyl1hpkdx/video/upload/v1782827288/ai_carreer_rndrjs.mp4",
     ],
     github: "https://github.com/madangs89/CoPolish",
-
   },
   {
     slug: "schema-genius",
