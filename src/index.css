@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fcfbfc;
+  --color-ink: #111111;
+  --color-ink-soft: #4a4a4a;
+  --color-line: #e3e1dc;
+  --color-yellow: #f3dd6a;
+  --color-yellow-deep: #e8cd3f;
+  --font-display: "Anton", "Arial Black", "Helvetica Neue", Impact, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+/* faint engineering grid backdrop, matches reference screenshots */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(17,17,17,0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17,17,17,0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.dot-paper {
+  background-image: radial-gradient(rgba(17,17,17,0.18) 1px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+/* hairline scaffold rails used across sections (mirrors reference margins) */
+.rail {
+  position: relative;
+}
+.rail::before,
+.rail::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--color-line);
+}
+.rail::before { left: 5%; }
+.rail::after { right: 5%; }
+
+@media (max-width: 768px) {
+  .rail::before { left: 5%; }
+  .rail::after { right: 5%; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
