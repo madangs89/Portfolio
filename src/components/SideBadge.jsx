@@ -76,12 +76,12 @@ export default function SideBadge({ currentPage, navigateTo }) {
 
               <div className="mt-8 border-t border-white/10 pt-5 flex items-center justify-between">
                 <p className="font-mono text-[10px] tracking-[0.15em] text-paper/25">MADANA GS</p>
-                <button
+                {/* <button
                   onClick={() => { setOpen(false); navigateTo("works"); }}
                   className="font-body text-xs text-yellow hover:text-yellow-deep transition-colors"
                 >
                   View projects →
-                </button>
+                </button> */}
               </div>
             </motion.div>
           </>
