@@ -7,7 +7,7 @@ const LINKS = [
   {
     label: "HOME",
     href: "#home",
-    visible: (pathname) => pathname.startsWith("/project"),
+    visible: (pathname) => pathname.startsWith("/project") || pathname === "/",
   },
   {
     label: "WORKS",
